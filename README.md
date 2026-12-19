@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Harshad Rawat - Java Backend Developer - 3D Minecraft world" />
+  <img src="./banner.svg" width="100%" alt="Harshad Rawat - Java Backend Developer - 3D Minecraft world" />
 </p>
 
 <p align="center">
@@ -9,24 +9,24 @@
   <a href="https://leetcode.com/u/Harshad_Rawat12/"><img src="https://img.shields.io/badge/LEETCODE-271_SOLVED-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 </p>
 
-<img src="./assets/divider-grass.svg" width="100%" alt="" />
+<img src="./divider-grass.svg" width="100%" alt="" />
 
-<img src="./assets/h-player.svg" width="100%" alt="Player Profile" />
+<img src="./h-player.svg" width="100%" alt="Player Profile" />
 <p align="center">
-  <img src="./assets/player.svg" width="100%" alt="Player card: Harshad Rawat, Java Backend Developer - Spring Boot, Redis, RabbitMQ, JWT, MySQL, Docker, GitHub Actions" />
+  <img src="./player.svg" width="100%" alt="Player card: Harshad Rawat, Java Backend Developer - Spring Boot, Redis, RabbitMQ, JWT, MySQL, Docker, GitHub Actions" />
 </p>
 
-<img src="./assets/h-hotbar.svg" width="100%" alt="Hotbar - Tech Stack" />
+<img src="./h-hotbar.svg" width="100%" alt="Hotbar - Tech Stack" />
 <p align="center">
-  <img src="./assets/hotbar.svg" width="100%" alt="Tech stack hotbar: Java 17, Spring Boot, Security, Redis, RabbitMQ, MySQL, Docker, CI/CD, Spring AI" />
+  <img src="./hotbar.svg" width="100%" alt="Tech stack hotbar: Java 17, Spring Boot, Security, Redis, RabbitMQ, MySQL, Docker, CI/CD, Spring AI" />
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,react,mysql,redis,rabbitmq,docker,githubactions,git,postman,intellij&perline=11" alt="Tech stack icons" />
 </p>
 
-<img src="./assets/divider-grass.svg" width="100%" alt="" />
+<img src="./divider-grass.svg" width="100%" alt="" />
 
-<img src="./assets/h-terrain.svg" width="100%" alt="3D Overworld Terrain - Live Contributions" />
+<img src="./h-terrain.svg" width="100%" alt="3D Overworld Terrain - Live Contributions" />
 
 <!-- Generated daily by .github/workflows/profile-3d.yml (run it once manually: Actions > GitHub-Profile-3D-Contrib > Run workflow) -->
 <p align="center">
@@ -42,15 +42,15 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshadRawat&layout=compact&hide_border=true&bg_color=1B1B1B&title_color=55FF55&text_color=FFFFFF&custom_title=Ore%20Veins%20(Top%20Languages)" height="170" alt="Top languages" />
 </p>
 
-<img src="./assets/divider-grass.svg" width="100%" alt="" />
+<img src="./divider-grass.svg" width="100%" alt="" />
 
-<img src="./assets/h-builds.svg" width="100%" alt="Featured Builds - World Saves" />
+<img src="./h-builds.svg" width="100%" alt="Featured Builds - World Saves" />
 
 ### 🧱 Build #1: [LifeLink](https://github.com/HarshadRawat/lifelink-blood-donor-system) — Emergency Blood Donor Response Platform
 
 <p align="center">
   <a href="https://github.com/HarshadRawat/lifelink-blood-donor-system">
-    <img src="./assets/card-lifelink.svg" width="100%" alt="LifeLink: 9.3x faster donor matching, row-level locking, RabbitMQ alerts, JWT security" />
+    <img src="./card-lifelink.svg" width="100%" alt="LifeLink: 9.3x faster donor matching, row-level locking, RabbitMQ alerts, JWT security" />
   </a>
 </p>
 
@@ -71,13 +71,13 @@
   <a href="https://github.com/HarshadRawat/lifelink-blood-donor-system"><img src="https://img.shields.io/badge/WORLD_SAVE-SOURCE_CODE-2B2B2B?style=for-the-badge&logo=github" alt="Source Code"/></a>
 </p>
 
-<img src="./assets/divider-nether.svg" width="100%" alt="" />
+<img src="./divider-nether.svg" width="100%" alt="" />
 
 ### 🧱 Build #2: [HelpDesk](https://github.com/HarshadRawat/helpdesk-backend) — IT Ticket Management System
 
 <p align="center">
   <a href="https://github.com/HarshadRawat/helpdesk-backend">
-    <img src="./assets/card-helpdesk.svg" width="100%" alt="HelpDesk: role-based access, optimistic locking, SLA tracking, audit trail" />
+    <img src="./card-helpdesk.svg" width="100%" alt="HelpDesk: role-based access, optimistic locking, SLA tracking, audit trail" />
   </a>
 </p>
 
@@ -96,13 +96,13 @@
   <a href="https://helpdesk-backend-production-7f4522ed.up.railway.app/swagger-ui/index.html"><img src="https://img.shields.io/badge/CRAFTING_BOOK-SWAGGER-7F7F7F?style=for-the-badge" alt="Swagger"/></a>
 </p>
 
-<img src="./assets/divider-nether.svg" width="100%" alt="" />
+<img src="./divider-nether.svg" width="100%" alt="" />
 
 ### 🧱 Build #3: [LedgerFlow](https://github.com/Bean-Pay/LedgerFlow) — Payments, Ledger & Reconciliation Platform
 
 <p align="center">
   <a href="https://github.com/Bean-Pay/LedgerFlow">
-    <img src="./assets/card-ledgerflow.svg" width="100%" alt="LedgerFlow: payments, double-entry ledger, AI-assisted reconciliation with Spring AI" />
+    <img src="./card-ledgerflow.svg" width="100%" alt="LedgerFlow: payments, double-entry ledger, AI-assisted reconciliation with Spring AI" />
   </a>
 </p>
 
@@ -118,11 +118,11 @@
   <a href="https://github.com/Bean-Pay/LedgerFlow"><img src="https://img.shields.io/badge/WORLD_SAVE-LEDGERFLOW_REPO-2B2B2B?style=for-the-badge&logo=github" alt="LedgerFlow Repo"/></a>
 </p>
 
-<img src="./assets/divider-grass.svg" width="100%" alt="" />
+<img src="./divider-grass.svg" width="100%" alt="" />
 
-<img src="./assets/h-adv.svg" width="100%" alt="Advancements" />
+<img src="./h-adv.svg" width="100%" alt="Advancements" />
 <p align="center">
-  <img src="./assets/advancements.svg" width="100%" alt="Advancements: Diamonds, Cover Me With Diamonds, Redstone Engineer, Enchanter, Librarian, Free the End" />
+  <img src="./advancements.svg" width="100%" alt="Advancements: Diamonds, Cover Me With Diamonds, Redstone Engineer, Enchanter, Librarian, Free the End" />
 </p>
 
 <p align="center">
@@ -130,9 +130,9 @@
   <img src="https://img.shields.io/badge/ACHIEVEMENT_UNLOCKED-271_PROBLEMS_SOLVED-5D8731?style=for-the-badge" alt="271 Problems Solved"/>
 </p>
 
-<img src="./assets/h-chat.svg" width="100%" alt="Server Chat - Contact" />
+<img src="./h-chat.svg" width="100%" alt="Server Chat - Contact" />
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Nether portal and server chat: Harshad Rawat is open to work" />
+  <img src="./footer.svg" width="100%" alt="Nether portal and server chat: Harshad Rawat is open to work" />
 </p>
 
 <p align="center">
